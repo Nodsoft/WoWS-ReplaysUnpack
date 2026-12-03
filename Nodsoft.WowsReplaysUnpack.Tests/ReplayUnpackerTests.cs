@@ -129,6 +129,7 @@ public sealed class ReplayUnpackerTests
 		yield return ["15.8.wowsreplay"];
 		yield return ["15.9.wowsreplay"];
 		yield return ["15.10.wowsreplay"];
+		yield return ["15.11.wowsreplay"];
 
 
 
